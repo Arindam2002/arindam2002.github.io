@@ -1,0 +1,68 @@
+.hero {
+  padding-block: clamp(4.8rem, 10.5svh, 6.5rem) 0;
+}
+
+.hero h1 {
+  grid-column: 1 / -1;
+}
+
+.hero .text {
+  grid-column: 1 / 8;
+  gap: 1.7rem;
+  padding-bottom: 17svh;
+}
+
+.hero .text p {
+  max-width: 27em;
+  font-size: clamp(1.1875rem, min(1.6vw, 2.7svh), 1.7rem);
+  line-height: 1.42;
+}
+
+.shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+}
+
+.water {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 2;
+  height: 12.5svh;
+  background: var(--lake);
+}
+
+@media (min-width: 64.01em), (min-width: 48em) and (orientation: landscape) and (min-height: 30.01em) {
+  /* Narrow enough that Resume and Hire me wrap onto a second row: in one row they reach the duck. */
+  .shortcuts {
+    max-width: 36rem;
+  }
+
+  .hero .duck-slot {
+    right: calc(3vw + var(--inset));
+    bottom: 4.2svh;
+    width: 46vw;
+    height: min(74svh, 46vw);
+  }
+}
+
+@media (max-width: 47.99em), (max-width: 64em) and (orientation: portrait), (max-width: 64em) and (max-height: 30em) {
+  .hero {
+    padding-top: 5.2rem;
+  }
+
+  .hero .text {
+    order: 1;
+    padding: 0;
+  }
+
+  .hero .duck-slot {
+    order: 2;
+    height: min(40svh, 96vw);
+    margin-bottom: 3.4svh;
+  }
+
+  .water {
+    height: 8.5svh;
+  }
+}

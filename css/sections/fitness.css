@@ -1,0 +1,79 @@
+.fitness {
+  min-height: 78svh;
+  background: var(--paper);
+}
+
+.fitness .text {
+  grid-column: 1 / 6;
+}
+
+.result {
+  position: absolute;
+  top: clamp(4rem, 11svh, 6.5rem);
+  right: var(--edge);
+  z-index: 0;
+  margin: 0;
+}
+
+.result time {
+  display: block;
+  font: 500 min(17vw, 32svh) / .86 var(--font-display);
+  letter-spacing: -.045em;
+}
+
+.result figcaption {
+  margin: 1.2rem 0 0 .55vw;
+}
+
+/* The track the duck runs along. */
+.track {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 0;
+  height: 11svh;
+  background: var(--deep);
+}
+
+@media (min-width: 64.01em), (min-width: 48em) and (orientation: landscape) and (min-height: 30.01em) {
+  .fitness {
+    padding-bottom: calc(36svh + 1.4rem);
+  }
+
+  .fitness .duck-slot {
+    left: var(--inset);
+    bottom: calc(11svh - 1rem);
+    width: 24vw;
+    height: 25svh;
+  }
+}
+
+@media (max-width: 47.99em), (max-width: 64em) and (orientation: portrait), (max-width: 64em) and (max-height: 30em) {
+  .fitness {
+    min-height: 0;
+  }
+
+  .fitness .text {
+    margin-bottom: 1.2rem;
+  }
+
+  .result {
+    position: static;
+    order: 1;
+  }
+
+  .result time {
+    font-size: 30vw;
+    line-height: .9;
+  }
+
+  .result figcaption {
+    margin: .8rem 0 0;
+  }
+
+  .fitness .duck-slot {
+    order: 2;
+    width: 50vw;
+    height: min(26svh, 52vw);
+    margin: 1.4rem 0 calc(11svh - 1rem);
+  }
+}

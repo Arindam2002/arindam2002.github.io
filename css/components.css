@@ -1,0 +1,94 @@
+/* Every project answers the same few questions, in the same order. */
+.facts {
+  display: grid;
+  gap: .95rem;
+  max-width: 34em;
+  margin: 0;
+}
+
+.facts > div {
+  display: grid;
+  grid-template-columns: 7.7em minmax(0, 1fr);
+  column-gap: 1em;
+}
+
+.facts dt {
+  font-weight: 600;
+}
+
+.facts dd {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.5rem;
+}
+
+.links a:not(.button) {
+  padding: .3rem 0;
+  font-weight: 500;
+}
+
+.facts a,
+.links a:not(.button) {
+  text-decoration-thickness: 2px;
+  text-underline-offset: .22em;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3.5rem;
+  padding: 0 1.45rem;
+  background: #fff;
+  color: var(--deep);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 140ms var(--ease-out), background-color 160ms ease;
+}
+
+.button.primary {
+  background: var(--duck);
+}
+
+.button:active {
+  transform: scale(.96);
+}
+
+@media (hover: hover) {
+  .button:hover {
+    background: #eef4f4;
+  }
+
+  .button.primary:hover {
+    background: #ffd84a;
+  }
+
+  .links a:not(.button):hover {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
+}
+
+@media (max-width: 47.99em), (max-width: 64em) and (orientation: portrait), (max-width: 64em) and (max-height: 30em) {
+  .facts {
+    gap: 1.05rem;
+  }
+
+  .facts > div {
+    display: block;
+  }
+
+  .facts dt {
+    margin-bottom: .1rem;
+  }
+
+  .button {
+    min-height: 3.2rem;
+    padding: 0 1.1rem;
+  }
+}

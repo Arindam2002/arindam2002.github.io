@@ -1,0 +1,102 @@
+.ask {
+  padding-bottom: 0;
+  /* The duck sits low, behind the footer. Clipping it here stops its still picture from stretching the page past the footer. */
+  overflow-y: clip;
+}
+
+.ask .text {
+  grid-column: 1 / 8;
+  gap: 1.4rem;
+  padding-bottom: clamp(4rem, 12svh, 7rem);
+}
+
+/* What the duck says back. */
+.reply {
+  display: flex;
+  align-items: flex-end;
+  min-height: 2.3em;
+  font: 500 min(2.5vw, 2.1rem) / 1.15 var(--font-display);
+  letter-spacing: -.012em;
+}
+
+.tell-form {
+  display: flex;
+  gap: .5rem;
+  width: min(100%, 42rem);
+}
+
+.tell-form input {
+  flex: 1;
+  min-width: 0;
+  height: 4rem;
+  padding: 0 1.2rem;
+  background: #fff;
+}
+
+.tell-form input::placeholder {
+  color: #51686d;
+  opacity: 1;
+}
+
+.tell-form .button {
+  height: 4rem;
+}
+
+.follow-up {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .6rem 1.3rem;
+  min-height: 3.5rem;
+}
+
+.follow-up .button {
+  background: var(--deep);
+  color: #fff;
+}
+
+@media (hover: hover) {
+  .follow-up .button:hover {
+    background: #174650;
+  }
+}
+
+@media (min-width: 64.01em), (min-width: 48em) and (orientation: landscape) and (min-height: 30.01em) {
+  .ask .duck-slot {
+    right: calc(2vw + var(--inset));
+    bottom: -3.4svh;
+    width: 42vw;
+    height: min(72svh, 46vw);
+  }
+}
+
+@media (max-width: 47.99em), (max-width: 64em) and (orientation: portrait), (max-width: 64em) and (max-height: 30em) {
+  .ask .text {
+    padding-bottom: 0;
+  }
+
+  .reply {
+    font-size: 1.8rem;
+  }
+
+  .tell-form {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .tell-form input {
+    flex: none;
+    width: 100%;
+    height: 3.6rem;
+  }
+
+  .tell-form .button {
+    justify-content: center;
+    height: 3.4rem;
+  }
+
+  .ask .duck-slot {
+    height: min(40svh, 96vw);
+    margin-bottom: -2.6svh;
+  }
+}

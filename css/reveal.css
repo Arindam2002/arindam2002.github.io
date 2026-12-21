@@ -1,0 +1,19 @@
+/* Headings and text below the fold rise into place as they scroll into view (js/reveal.js). */
+@media (prefers-reduced-motion: no-preference) {
+  [data-reveal] {
+    transition: opacity 600ms var(--ease-out), transform 800ms var(--ease-out);
+  }
+
+  .text[data-reveal] {
+    transition-delay: 80ms;
+  }
+
+  figure[data-reveal] {
+    transition-delay: 160ms;
+  }
+
+  [data-reveal="waiting"] {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+}

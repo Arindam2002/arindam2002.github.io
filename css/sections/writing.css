@@ -1,0 +1,25 @@
+.writing {
+  background: var(--lake);
+  color: #f2fafa;
+}
+
+.writing h2,
+.writing .text {
+  grid-column: 7 / 13;
+}
+
+@media (min-width: 64.01em), (min-width: 48em) and (orientation: landscape) and (min-height: 30.01em) {
+  .writing .duck-slot {
+    left: calc(var(--inset) - 1vw);
+    bottom: 0;
+    width: 44vw;
+    height: min(80svh, 50vw);
+  }
+}
+
+@media (max-width: 47.99em), (max-width: 64em) and (orientation: portrait), (max-width: 64em) and (max-height: 30em) {
+  .writing .duck-slot {
+    left: -5vw;
+    height: min(42svh, 92vw);
+  }
+}

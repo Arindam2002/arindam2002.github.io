@@ -1,0 +1,5 @@
+/* The duck's still picture hangs below the section. On the home page the next section covers that;
+   here nothing comes after it, so clip it or the page scrolls past the water. */
+.not-found {
+  overflow-y: clip;
+}

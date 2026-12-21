@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Arindam Upadhyay, AI engineer in Bengaluru, and a duck</title>
+  <meta name="description" content="I’m Ari, an AI engineer in Bengaluru. Here’s what I do at work, what I’ve built and what I’m like, as explained to a rubber duck.">
+  <meta name="theme-color" content="#d9e5e7">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="canonical" href="https://arindam2002.github.io/">
+  <meta property="og:url" content="https://arindam2002.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Arindam Upadhyay, AI engineer in Bengaluru, and a duck">
+  <meta property="og:description" content="I’m Ari, an AI engineer in Bengaluru. Here’s what I do at work, what I’ve built and what I’m like, as explained to a rubber duck.">
+  <meta property="og:image" content="https://arindam2002.github.io/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A yellow rubber duck next to the words: Hi, I’m Ari. This is my duck.">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=boska@500&amp;display=swap">
+  <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600&amp;display=swap">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/duck.css">
+  <link rel="stylesheet" href="css/sections/hero.css">
+  <link rel="stylesheet" href="css/sections/work.css">
+  <link rel="stylesheet" href="css/sections/agent.css">
+  <link rel="stylesheet" href="css/sections/canteen.css">
+  <link rel="stylesheet" href="css/sections/writing.css">
+  <link rel="stylesheet" href="css/sections/music.css">
+  <link rel="stylesheet" href="css/sections/fitness.css">
+  <link rel="stylesheet" href="css/sections/trip.css">
+  <link rel="stylesheet" href="css/sections/hire.css">
+  <link rel="stylesheet" href="css/sections/ask.css">
+  <link rel="stylesheet" href="css/reveal.css">
+
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a href="#top">Arindam Upadhyay</a>
+    <nav aria-label="Main">
+      <a href="#writing">Writing</a>
+      <a href="https://www.linkedin.com/in/upadhyay-arindam/">LinkedIn</a>
+      <a href="mailto:arindamupadhyay2002@gmail.com?subject=Hi%20Ari">Email</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section hero" id="top">
+      <h1>Hi, I’m Ari.<br>This is my duck.</h1>
+      <div class="text">
+        <p>I’m an AI engineer in Bengaluru, India, and I think best out loud. Programmers have a trick for that: when you’re stuck, you explain the problem to a rubber duck, and for some reason it helps. This one has heard about everything I’ve worked on, so here’s what I told&nbsp;it.</p>
+        <nav class="shortcuts" aria-label="Shortcuts">
+          <a class="button" href="#work">My job</a>
+          <a class="button" href="#built">Things I’ve built</a>
+          <a class="button" href="#life">Outside work</a>
+          <a class="button" href="arindam-upadhyay-resume.pdf" download>Resume</a>
+          <a class="button primary" href="#hire">Hire me</a>
+        </nav>
+      </div>
+      <div class="duck-slot" data-pose="hero" role="img" aria-label="A yellow rubber duck, looking at you">
+        <img src="img/duck/hero.webp" width="1100" height="1000" alt="">
+      </div>
+      <div class="water"></div>
+    </section>
+
+    <section class="section work" id="work">
+      <h2 data-reveal>I started on the backend.<br>Now I ship AI at scale.</h2>
+      <div class="text" data-reveal>
+        <dl class="facts">
+          <div>
+            <dt>The job</dt>
+            <dd>I’m a senior software engineer at a Swedish company that makes software for customs and shipping. Since January 2024 I’ve done a bit of everything on the backend: APIs, databases, logins, monitoring, and turning emails into shipment&nbsp;bookings.</dd>
+          </div>
+          <div>
+            <dt>Since mid-2025</dt>
+            <dd>I built the AI system that reads customers’ invoices, so nobody has to type them out, and led its move from slow, expensive rented servers to our own (the duck is sitting on one). I also built a tool that lets our support team fix orders by chatting with an AI. When an order fails, AI agents try to fix it first and call a person if they’re&nbsp;stuck.</dd>
+          </div>
+          <div>
+            <dt>How it’s going</dt>
+            <dd>The invoice reader went from 5 customers to more than 500, and it reads tens of thousands of pages a&nbsp;month.</dd>
+          </div>
+          <div>
+            <dt>The nerdy bit</dt>
+            <dd>Qwen on vLLM, behind a FastAPI gateway I built, at around 150,000 requests a month. MCP for the support tool, Claude for the agents, and evals before we swap models. C#, .NET, SQL Server and&nbsp;Azure.</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="server" aria-hidden="true">
+        <span style="--led: 0"></span>
+        <span style="--led: 3"></span>
+        <span style="--led: 1"></span>
+        <span style="--led: 5"></span>
+        <span style="--led: 2"></span>
+        <span style="--led: 4"></span>
+      </div>
+      <div class="duck-slot mirrored" data-pose="work" role="img" aria-label="The duck sitting on a server">
+        <img src="img/duck/work.webp" width="1100" height="1000" alt="" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section agent" id="built">
+      <h2 data-reveal>On the side, I built<br>an AI shipping clerk.</h2>
+      <div class="text" data-reveal>
+        <dl class="facts">
+          <div>
+            <dt>What it is</dt>
+            <dd>Say you want to send some boxes from Pune to Kuwait. You email a company that arranges shipping, and someone there asks a few carriers what they’d charge, compares the prices and sends you a quote. This does that person’s job. It writes all the emails, but someone still has to press&nbsp;send.</dd>
+          </div>
+          <div>
+            <dt>Why I built it</dt>
+            <dd>It’s what people call an AI agent, which means AI that works through a whole job and doesn’t just chat. I wanted to understand how they really work, so I wrote one from&nbsp;scratch.</dd>
+          </div>
+          <div>
+            <dt>How it’s going</dt>
+            <dd>It can do the whole job now, though only in a test inbox so&nbsp;far.</dd>
+          </div>
+          <div>
+            <dt>The nerdy bit</dt>
+            <dd>Python and the Claude API. I wrote the agent loop by hand, with no&nbsp;framework.</dd>
+          </div>
+        </dl>
+        <div class="links">
+          <a href="https://github.com/Arindam2002/freight-quoting-agent">See the code</a>
+          <a href="https://github.com/Arindam2002/TinyAgent">A smaller agent I’m building from a book</a>
+        </div>
+      </div>
+      <div class="duck-slot" data-pose="agent" role="img" aria-label="The duck holding an airmail envelope">
+        <img src="img/duck/agent.webp" width="1500" height="1000" alt="" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section canteen">
+      <h2 data-reveal>In college, we built<br>a canteen app.</h2>
+      <div class="text" data-reveal>
+        <dl class="facts">
+          <div>
+            <dt>What it was</dt>
+            <dd>Sizzlr was an app for ordering food from the college canteen on your&nbsp;phone.</dd>
+          </div>
+          <div>
+            <dt>How it went</dt>
+            <dd>We built it at a hackathon, and it won us ₹2&nbsp;lakh in funding (about $2,400) and a stall at the G20 Startup Expo in&nbsp;2023.</dd>
+          </div>
+          <div>
+            <dt>My part</dt>
+            <dd>I co-founded it and worked on both the app and the backend. I also talked to students about what they wanted, and pitched&nbsp;it.</dd>
+          </div>
+          <div>
+            <dt>The nerdy bit</dt>
+            <dd>Flutter for the app, and Node.js and MongoDB for the&nbsp;backend.</dd>
+          </div>
+        </dl>
+      </div>
+      <img class="poster" src="img/sizzlr-poster.webp" width="900" height="1288" alt="The Sizzlr poster: three friends ordering food from a phone" loading="lazy">
+      <div class="duck-slot" data-pose="canteen" role="img" aria-label="The duck in a chef’s hat">
+        <img src="img/duck/canteen.webp" width="1100" height="1200" alt="" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section writing" id="writing">
+      <h2 data-reveal>I write about<br>what I learn.</h2>
+      <div class="text" data-reveal>
+        <p>It’s things I come across in different projects. I write them down mainly for myself, but I like sharing them too, so here they&nbsp;are.</p>
+        <dl class="facts">
+          <div data-act="ice">
+            <dt><a href="https://arindam2002.github.io/archive/blog/vllm-multimodal-cache-bug-deep-dive">The day our AI froze</a></dt>
+            <dd>One afternoon the AI at work quietly stopped reading, and nothing warned us. I explain what broke, why, and what we changed so we’d notice next time. There are&nbsp;drawings.</dd>
+          </div>
+          <div data-act="badge">
+            <dt><a href="https://arindam2002.github.io/archive/blog/authorizing-ai-agents-part-1-the-borrowed-badge">The borrowed badge</a></dt>
+            <dd>If an AI changes something in a company’s records, someone will ask who did it. I explain how to let an AI do the work without handing it a master key. <a href="https://arindam2002.github.io/archive/blog/authorizing-ai-agents-part-2-wiring-it-up">Part two</a> has the&nbsp;code.</dd>
+          </div>
+          <div>
+            <dt>The nerdy bit</dt>
+            <dd>They’re about vLLM, MCP and&nbsp;OAuth.</dd>
+          </div>
+        </dl>
+        <div class="links">
+          <a href="https://arindam2002.github.io/archive/blog/">My blog</a>
+          <a href="https://medium.com/@arindamupadhyay2002">Medium</a>
+        </div>
+      </div>
+      <div class="duck-slot mirrored" data-pose="writing" role="img" aria-label="The duck in reading glasses, with a pencil in its beak">
+        <img src="img/duck/writing.webp" width="1100" height="1000" alt="" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section music" id="life">
+      <h2 data-reveal>I play guitar and sing.</h2>
+      <div class="text" data-reveal>
+        <p>I was in the music club in college, and I used to perform spoken word poetry on stage&nbsp;too.</p>
+      </div>
+      <div class="spotlight"></div>
+      <div class="duck-slot" data-pose="music" role="img" aria-label="The duck at a microphone">
+        <img src="img/duck/music.webp" width="1500" height="1000" alt="" loading="lazy">
+      </div>
+      <div class="floor"></div>
+    </section>
+
+    <section class="section fitness">
+      <h2 data-reveal>I’m into fitness.</h2>
+      <div class="text" data-reveal>
+        <p>Mostly the gym and trekking. I also did a HYROX, just for the challenge and to have something to look forward to. It’s a race where you run a kilometre, do a workout, and repeat that eight times. I did it with a teammate after two months of training. Hopefully an Ironman&nbsp;someday.</p>
+      </div>
+      <figure class="result">
+        <time datetime="PT2H8M42S">2:08:42</time>
+        <figcaption>Our HYROX time</figcaption>
+      </figure>
+      <div class="track"></div>
+      <div class="duck-slot" data-pose="fitness" role="img" aria-label="The duck in a sweatband, running too">
+        <img src="img/duck/fitness.webp" width="1100" height="1000" alt="" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section trip">
+      <h2 data-reveal>My first trip abroad<br>was 21 days long.</h2>
+      <div class="text" data-reveal>
+        <p>I wanted to put myself out there and see first hand how people live, instead of watching reels about it. So I went to Italy, Slovenia and Croatia to meet and talk to strangers, and that’s what I did. Sometimes I had to be the one to start, but people were really nice, and there was always someone who wanted to&nbsp;chat.</p>
+        <p>I didn’t know I was living in a bubble, but after the trip I sure did. I came back with different perspectives on life, and I’m adjusting mine bit by bit to go in the direction I&nbsp;want.</p>
+      </div>
+      <div class="duck-slot mirrored" data-pose="trip" role="img" aria-label="The duck in sunglasses">
+        <img src="img/duck/trip.webp" width="1100" height="1000" alt="" loading="lazy">
+      </div>
+      <figure data-reveal>
+        <img src="img/lake-bled.webp" width="1100" height="1956" alt="Ari by Lake Bled, with a real duck swimming past" loading="lazy">
+        <figcaption>Lake Bled, Slovenia. That duck is real.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section hire" id="hire">
+      <h2 data-reveal>You can hire me.<br>The duck comes free.</h2>
+      <div class="text" data-reveal>
+        <dl class="facts">
+          <div>
+            <dt>What I do</dt>
+            <dd>Mostly AI and backend work, but I can build a whole app or product from scratch too. I can add AI to something you already have, build an AI agent that handles a task for you, or set up the servers it all runs on. If it’s something else in tech, ask, and I’ll tell you if I’m the right&nbsp;person.</dd>
+          </div>
+          <div>
+            <dt>How it works</dt>
+            <dd>Full-time, contract or consulting, I’m up for any of them. You don’t have to be in India either, since I can work with you as a&nbsp;consultant.</dd>
+          </div>
+          <div>
+            <dt>What helps me</dt>
+            <dd>A few years of working with customers, companies and startups. Claude, an AI, helps me get things done faster. I guide it and check its work. The duck just&nbsp;listens.</dd>
+          </div>
+          <div>
+            <dt>The nerdy bit</dt>
+            <dd>Python, FastAPI, C#, .NET, Flutter, vLLM, MCP, <span class="nowrap">fine-tuning</span>, Docker and&nbsp;Azure.</dd>
+          </div>
+        </dl>
+        <div class="links">
+          <a class="button" href="mailto:arindamupadhyay2002@gmail.com?subject=Hi%20Ari%2C%20about%20some%20work">Email me</a>
+          <a href="arindam-upadhyay-resume.pdf" download>Resume</a>
+          <a href="https://www.linkedin.com/in/upadhyay-arindam/">LinkedIn</a>
+        </div>
+      </div>
+      <div class="duck-slot" data-pose="hire" role="img" aria-label="The duck in a shirt and tie">
+        <img src="img/duck/hire.webp" width="1100" height="1000" alt="" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section ask" id="ask">
+      <h2 data-reveal>Your turn.<br>Tell the duck.</h2>
+      <div class="text" data-reveal>
+        <p>Stuck on something? Explain it to the duck, the way I do. If you’d like me to hear it too, you can send it all as an email when you’re&nbsp;done.</p>
+        <p class="reply" id="reply" aria-live="polite">Quack. I’m&nbsp;listening.</p>
+        <form class="tell-form" id="tell-the-duck">
+          <input name="line" aria-label="Tell the duck" placeholder="So, the thing is" autocomplete="off" maxlength="300">
+          <button class="button primary">Tell the duck</button>
+        </form>
+        <div class="follow-up">
+          <a class="button" id="email-this" href="mailto:arindamupadhyay2002@gmail.com" hidden>Email this to Ari</a>
+          <p>The duck won’t give advice, and nothing you type here reaches me unless you email&nbsp;it.</p>
+        </div>
+      </div>
+      <div class="duck-slot" data-pose="ask" role="img" aria-label="The duck, listening">
+        <img src="img/duck/ask.webp" width="1100" height="1000" alt="" loading="lazy">
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>I’m always up for a chat, nerdy or&nbsp;not.</p>
+    <div class="links">
+      <a href="mailto:arindamupadhyay2002@gmail.com?subject=Hi%20Ari">Email</a>
+      <a href="https://www.linkedin.com/in/upadhyay-arindam/">LinkedIn</a>
+      <a href="arindam-upadhyay-resume.pdf" download>Resume</a>
+      <a href="https://github.com/Arindam2002">GitHub</a>
+      <a href="https://arindam2002.github.io/archive/blog/">Blog</a>
+      <a href="https://medium.com/@arindamupadhyay2002">Medium</a>
+    </div>
+  </footer>
+
+  <div id="duck-stage">
+    <canvas aria-hidden="true"></canvas>
+    <button type="button" aria-label="Squeak the duck"></button>
+  </div>
+</body>
+</html>

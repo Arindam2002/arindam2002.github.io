@@ -1,0 +1,31 @@
+.hire {
+  background: var(--deep);
+  color: #eaf4f5;
+}
+
+.hire .links {
+  align-items: center;
+}
+
+@media (min-width: 64.01em), (min-width: 48em) and (orientation: landscape) and (min-height: 30.01em) {
+  .hire .text {
+    grid-column: 1 / 8;
+  }
+
+  .hire .facts {
+    max-width: 39.5em;
+  }
+
+  .hire .duck-slot {
+    right: calc(var(--inset) - 2.5vw);
+    bottom: 0;
+    width: 50vw;
+    height: min(92svh, 54vw);
+  }
+}
+
+@media (max-width: 47.99em), (max-width: 64em) and (orientation: portrait), (max-width: 64em) and (max-height: 30em) {
+  .hire .duck-slot {
+    height: min(46svh, 102vw);
+  }
+}

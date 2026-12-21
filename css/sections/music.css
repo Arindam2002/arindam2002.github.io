@@ -1,0 +1,74 @@
+.music {
+  background: var(--deep);
+  color: #eaf4f5;
+  text-align: center;
+}
+
+.music h2 {
+  grid-column: 1 / -1;
+}
+
+.music .text {
+  grid-column: 1 / -1;
+  align-items: center;
+}
+
+.spotlight {
+  --size: 58svh;
+  position: absolute;
+  bottom: -4svh;
+  left: 50%;
+  z-index: 0;
+  width: var(--size);
+  height: var(--size);
+  margin-left: calc(var(--size) / -2);
+  border-radius: 50%;
+  background: #16505d;
+}
+
+/* The stage floor, in front of the duck's feet. */
+.floor {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 2;
+  height: 9svh;
+  background: #051c21;
+}
+
+@media (min-width: 64.01em), (min-width: 48em) and (orientation: landscape) and (min-height: 30.01em) {
+  .music .text {
+    padding-top: 1.2rem;
+  }
+
+  .music p {
+    max-width: none;
+  }
+
+  .music .duck-slot {
+    left: 50%;
+    bottom: 5.4svh;
+    width: 50vw;
+    height: 50svh;
+    margin-left: -25vw;
+  }
+}
+
+@media (max-width: 47.99em), (max-width: 64em) and (orientation: portrait), (max-width: 64em) and (max-height: 30em) {
+  .music {
+    min-height: 0;
+  }
+
+  .music .text {
+    margin-bottom: 3.2rem;
+  }
+
+  .spotlight {
+    --size: min(92vw, 46svh);
+  }
+
+  .music .duck-slot {
+    left: -7vw;
+    height: min(34svh, 64vw);
+    margin-bottom: 5.4svh;
+  }
+}

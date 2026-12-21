@@ -1,0 +1,103 @@
+.site-header {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.35rem var(--edge);
+  font-size: 1.0625rem;
+  font-weight: 500;
+}
+
+.site-header a {
+  padding: .35rem 0;
+  text-decoration: none;
+}
+
+.site-header nav {
+  display: flex;
+  gap: 1.6rem;
+}
+
+/* Every section is at least a screen tall, on a 12-column grid. */
+.section {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  grid-template-rows: auto 1fr;
+  column-gap: var(--margin);
+  min-height: 100svh;
+  padding: clamp(4rem, 11svh, 6.5rem) var(--edge);
+  overflow-x: clip;
+}
+
+.section > h2 {
+  grid-column: 1 / 9;
+}
+
+.section p {
+  max-width: 34rem;
+  text-wrap: pretty;
+}
+
+/* The words under each heading. */
+.text {
+  grid-column: 1 / 7;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  align-self: start;
+  gap: 1.2rem;
+  padding-top: clamp(1.4rem, 4svh, 2.4rem);
+}
+
+.site-footer {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: end;
+  gap: 1.5rem 3rem;
+  padding: clamp(3rem, 9svh, 5rem) var(--edge) 2.2rem;
+  background: var(--lake);
+  color: #f2fafa;
+}
+
+.site-footer .links {
+  gap: .5rem 1.8rem;
+}
+
+@media (hover: hover) {
+  .site-header a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+  }
+}
+
+@media (max-width: 47.99em), (max-width: 64em) and (orientation: portrait), (max-width: 64em) and (max-height: 30em) {
+  .site-header {
+    padding-block: 1rem;
+  }
+
+  .site-header nav {
+    gap: 1.1rem;
+  }
+
+  .site-header nav a:first-child {
+    display: none;
+  }
+
+  .section {
+    display: flex;
+    flex-direction: column;
+    gap: 1.3rem;
+    padding: clamp(4rem, 10svh, 6rem) var(--edge) 0;
+  }
+
+  .text {
+    align-self: stretch;
+    padding-top: 0;
+  }
+}

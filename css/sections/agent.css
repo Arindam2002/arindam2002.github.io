@@ -1,0 +1,21 @@
+.agent {
+  background: var(--deep);
+  color: #eaf4f5;
+}
+
+@media (min-width: 64.01em), (min-width: 48em) and (orientation: landscape) and (min-height: 30.01em) {
+  .agent .duck-slot {
+    right: calc(var(--inset) - 1vw);
+    bottom: 9svh;
+    width: 38vw;
+    height: min(50svh, 31vw);
+  }
+}
+
+@media (max-width: 47.99em), (max-width: 64em) and (orientation: portrait), (max-width: 64em) and (max-height: 30em) {
+  .agent .duck-slot {
+    left: 12.5vw;
+    height: min(34svh, 60vw);
+    margin-bottom: 9svh;
+  }
+}

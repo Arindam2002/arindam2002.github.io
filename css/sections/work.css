@@ -1,0 +1,98 @@
+.work {
+  background: var(--lake);
+  color: #f2fafa;
+}
+
+/* A server rack with blinking lights, for the duck to sit on. */
+.server {
+  position: absolute;
+  z-index: 0;
+  display: grid;
+  gap: .7rem;
+  padding: 1.6rem;
+  background: #061a1f;
+}
+
+.server span {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: .5rem;
+  padding-right: .9rem;
+  background: #12343c;
+}
+
+.server span::before,
+.server span::after {
+  content: "";
+  width: .6rem;
+  height: .6rem;
+  background: #2f6f78;
+}
+
+.server span::after {
+  background: var(--duck);
+}
+
+@keyframes led-blink {
+  0%,
+  60% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: .15;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* --led puts each light out of step with the others. */
+  .server span::after {
+    animation: led-blink 2.4s steps(2, jump-none) infinite;
+    animation-delay: calc(var(--led) * -370ms);
+  }
+}
+
+@media (min-width: 64.01em), (min-width: 48em) and (orientation: landscape) and (min-height: 30.01em) {
+  .work h2,
+  .work .text {
+    grid-column: 6 / 13;
+  }
+
+  .work .facts {
+    max-width: 39.5em;
+  }
+
+  .server {
+    left: calc(var(--edge) + 4vw);
+    bottom: 0;
+    width: 27vw;
+    height: 47svh;
+  }
+
+  .work .duck-slot {
+    left: calc(var(--edge) + 4vw);
+    bottom: calc(47svh - 1.7rem);
+    width: 27vw;
+    height: 42svh;
+  }
+}
+
+@media (max-width: 47.99em), (max-width: 64em) and (orientation: portrait), (max-width: 64em) and (max-height: 30em) {
+  .server {
+    position: relative;
+    order: 4;
+    align-self: center;
+    gap: .45rem;
+    width: min(62vw, 26rem);
+    height: 22svh;
+    margin-top: -1.4rem;
+    padding: 1rem;
+  }
+
+  .work .duck-slot {
+    order: 3;
+    height: min(34svh, 80vw);
+    margin-bottom: -.35rem;
+  }
+}

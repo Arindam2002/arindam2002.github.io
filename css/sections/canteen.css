@@ -1,0 +1,49 @@
+.canteen .text {
+  grid-column: 1 / 6;
+}
+
+.poster {
+  position: absolute;
+  z-index: 0;
+}
+
+/* This still is taller than the others, to fit the hat, so it's scaled up to match them. */
+.canteen .duck-slot img {
+  height: 180%;
+}
+
+@media (min-width: 64.01em), (min-width: 48em) and (orientation: landscape) and (min-height: 30.01em) {
+  .poster {
+    left: 45vw;
+    bottom: clamp(5rem, 14svh, 8rem);
+    width: auto;
+    height: 50svh;
+  }
+
+  .canteen .duck-slot {
+    right: calc(1vw + var(--inset));
+    bottom: calc(clamp(5rem, 14svh, 8rem) - 1.5rem);
+    width: 30vw;
+    height: min(50svh, 34vw);
+  }
+}
+
+@media (max-width: 47.99em), (max-width: 64em) and (orientation: portrait), (max-width: 64em) and (max-height: 30em) {
+  .poster {
+    position: relative;
+    order: 4;
+    align-self: flex-end;
+    width: 44vw;
+    height: auto;
+    margin: auto 0 8svh;
+  }
+
+  .canteen .duck-slot {
+    position: absolute;
+    left: calc(1vw + var(--inset));
+    bottom: calc(8svh - .9rem);
+    width: 50vw;
+    height: min(30svh, 50vw);
+    margin: 0;
+  }
+}
